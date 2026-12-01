@@ -1,0 +1,50 @@
+{
+  "season": 2026,
+  "week": 12,
+  "kind": "live",
+  "created_utc": "2026-12-01T11:02:12+00:00",
+  "git_commit": "c0346d1a17c87f282c08e4ad3fb39fdc9802bd29",
+  "model": {
+    "carry": 0.4,
+    "k": 10
+  },
+  "sources": {
+    "games": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv",
+    "team_stats": "https://github.com/nflverse/nflverse-data/releases/download/stats_team/stats_team_week_2026.parquet",
+    "player_stats": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.parquet",
+    "play_by_play": [
+      "nflverse pbp 2025",
+      "nflverse pbp 2026"
+    ]
+  },
+  "files": {
+    "games.csv": {
+      "sha256": "2beecf18b33b05bd3f61e4173ef6f943f0be1d341d0a9c562721b55ab34edb3d",
+      "bytes": 22211
+    },
+    "ledger.csv": {
+      "sha256": "547de083dc4ec10e79a4f7c75f58c0124a7b7427b94ec3af02569257615cf150",
+      "bytes": 134
+    },
+    "player_to_date.csv": {
+      "sha256": "7bffc2ea5d8e8795adf05322d5141968c713a32874b07a53fd342e92a9c1ca08",
+      "bytes": 577727
+    },
+    "player_week.csv": {
+      "sha256": "79a36c7cc319d47413da39d66959a5672b32e022f2b11ecfc791a251eac8470f",
+      "bytes": 408064
+    },
+    "ratings.csv": {
+      "sha256": "4d7b3b03409d6c38b944b1bdb8193c73aa5c3e98f67ba96d39e108355ccaecf6",
+      "bytes": 4559
+    },
+    "team_to_date.csv": {
+      "sha256": "b954cedc2120fb4b8363b944ec5e2c464c1b22a0f02daadd489139939c3eb0cb",
+      "bytes": 14518
+    },
+    "team_week.csv": {
+      "sha256": "350aacf564e7e5414297cb1e670b3228ab66f813b1f058629785bdfdbdf537fa",
+      "bytes": 15369
+    }
+  }
+}
